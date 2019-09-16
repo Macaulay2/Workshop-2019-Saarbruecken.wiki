@@ -5,7 +5,7 @@ Given a multi-graded module M over a polynomial ring, describe the set of multi-
 (Eisenbud, Schreyer)
 The goal is to compute the derived equivalence between the category of modules over the complete intersection of 2 quadrics and the category of sheaves on the hyperelliptic curve associated to the pencil of quadrics described by Reid, and Bondal-Orlov (Derived Categories of Coherent Sheaves, section 6).
 # 3. **Numerical Algebraic Geometry** 
-(Anton, Ruddy, Marc, Andras, Michael Ruddy, Markus) 
+(Anton, Ruddy, Marc, Andras, Michael Ruddy, Markus, Iman) 
 Give a numerical description of primary ideals.
 # 4. **Cohomology and Direct Images** 
 (Yeongrak)
