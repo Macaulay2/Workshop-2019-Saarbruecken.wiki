@@ -3,11 +3,11 @@ Given a multi-graded module M over a polynomial ring, describe the set of multi-
 # 2. **Clifford Algebras and Hyperelliptic Curves** (Eisenbud, Schreyer)
 The goal is to compute the derived equivalence between the category of modules over the complete intersection of 2 quadrics and the category of sheaves on the hyperelliptic curve associated to the pencil of quadrics described by Reid, and Bondal-Orlov (Derived Categories of Coherent Sheaves, section 6).
 # 3. **Numerical Algebraic Geometry** 
-(Anton, Ruddy, Marc, Andras, Michael Ruddy) 
+(Anton, Ruddy, Marc, Andras, Michael Ruddy, Markus) 
 Give a numerical description of primary ideals.
 # 4. ** Cohomology and Direct Images** (Yeongrak)
 # 5. **Construction of Varieties: surfaces and cubic 4-folds** 
-(R\'emi, Sasha, Michael)
+(R\'emi, Sasha, Michael, Giovanni, Isabel, Hoang Truong, Trung)
 # 6. **Minors of Generic Matrices**
 # 7. **Inverting a birational map on a projective space**
 # 8. **Tate resolutions for toric graded modules over Cox rings of Toric Varieties** (Eisenbud, Schreyer)
