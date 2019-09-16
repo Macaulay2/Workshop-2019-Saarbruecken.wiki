@@ -8,5 +8,5 @@ The goal is to compute the derived equivalence between the category of modules o
 # 6. **Minors of Generic Matrices**
 # 7. **Inverting a birational map on a projective space**
 # 8. **Tate resolutions for toric graded modules over Cox rings of Toric Varieties** (Eisenbud, Schreyer)
-# 9. **Hadamard product of varieties** (Imram) $X,Y \subset \PP^n$, project $X\times Y$ in the Segre embedding back to $\PP^n$ (diagonally).
+# 9. **Hadamard product of varieties** (Iman) $X,Y \subset \PP^n$, project $X\times Y$ in the Segre embedding back to $\PP^n$ (diagonally).
 # 10. **Fixing issues in the Macaulay2 system** (Eisenbud, Grayson, Stillman) See the "issues" tab for the Macaulay2 project on github
