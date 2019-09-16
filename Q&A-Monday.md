@@ -34,3 +34,12 @@ psi(M1)+psi(M2) <br>
 What is a better option to implement a method with different base rings as inputs, however, we need to play with several outputs sometimes? 
 
 ***
+
+Q2. (Markus)
+
+Occasionally, some messages refer to files in `/Users/dan`. Is this intended? For example:
+
+    i1 : code assert
+    stdio:1:1:(3): error: couldn't find file /Users/dan/src/M2/M2.git/M2/Macaulay2/d/startup.m2.in
+
+***
