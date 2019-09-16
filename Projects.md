@@ -8,7 +8,8 @@ The goal is to compute the derived equivalence between the category of modules o
 (Anton, Ruddy, Marc, Andras, Michael Ruddy, Markus, Iman) 
 Give a numerical description of primary ideals.
 # 4. **Cohomology and Direct Images** 
-(Yeongrak)
+(Yeongrak) Let $f:X \to Y \subset \mathbb{P}^n$ be a morphism of projective varieties, and let F be a complex of coherent sheaves on X. Inside the package "TateOnProducts", there is a method directImageComplex which computes the Beilinson representative of the direct image complex as a complex on $\mathbb{P}^n$. To complete, we need to attach the $\mathcal O_Y$-module structure on it. This might be achieved via taking a further finite projection to a projective space $\mathbb{P}^{\dim Y}$, and recovering the action of eliminated variables as matrices. In other words, we need to compute the induced maps between direct image complexes of multiplication maps $(\cdot y_i) : F \to F(1)$, where $y_i$ are coordinates of $\mathbb{P}^n$. Unfortunately, these induced maps do not provide the right action between direct image complexes in general, however, there are some evidences that they give the right action on homologies.
+
 # 5. **Construction of Varieties: surfaces and cubic 4-folds** 
 (R\'emi, Sasha, Michael, Giovanni, Isabel, Hoang Truong, Trung)
 # 6. **Minors of Generic Matrices**
