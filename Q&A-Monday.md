@@ -753,3 +753,49 @@ o57 = Tally{-1 => 1}
 o57 : Tally
 ```
 Notice that the keys in the tally displayed above appear in string-sorting order, not in numerical order.  This led to the creation of another issue: https://github.com/Macaulay2/M2/issues/1004
+
+***
+
+Q5.  Please describe `describe`.
+
+The idea of `describe` is twofold: to bypass the printing just of the symbol name to which the object has been assigned; and to show more information to the user in mathematician-readable form.  (The function `peek` shows everything inside an object, and is of interest mainly to programmers.)
+
+```
+i64 : viewHelp describe 
+
+i65 : R = QQ[x]
+
+o65 = R
+
+o65 : PolynomialRing
+
+i66 : R
+
+o66 = R
+
+o66 : PolynomialRing
+
+i67 : describe R
+
+o67 = QQ[x, Degrees => {1}, Heft => {1}, MonomialOrder => {MonomialSize => 32}, DegreeRank => 1]
+                                                          {GRevLex => {1}    }
+                                                          {Position => Up    }
+
+i68 : methods describe
+
+o68 = {0 => (describe, AffineVariety)       }
+      {1 => (describe, CoherentSheaf)       }
+      {2 => (describe, FractionField)       }
+      {3 => (describe, GaloisField)         }
+      {4 => (describe, GeneralOrderedMonoid)}
+      {5 => (describe, LocalRing)           }
+      {6 => (describe, Matrix)              }
+      {7 => (describe, Module)              }
+      {8 => (describe, PolynomialRing)      }
+      {9 => (describe, ProjectiveVariety)   }
+      {10 => (describe, QuotientRing)       }
+      {11 => (describe, RingMap)            }
+      {12 => (describe, Thing)              }
+
+o68 : NumberedVerticalList
+```
