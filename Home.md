@@ -8,6 +8,11 @@ Projects to work on:
 * [[Projects]]
 
 ***
+
+Tutorials:
+* [[Package creation tutorial]]
+
+***
 Ask Dan and Mike sessions:
 * [[Q and A Monday]]
 * [[Q and A Tuesday]]
