@@ -804,7 +804,7 @@ o68 : NumberedVerticalList
 
 Q6.  Please talk about `about`.
 
-The purpose of this function is to search the documentation for entries that match a "regular expression".  Read about regular expressions at https://faculty.math.illinois.edu/Macaulay2/doc/Macaulay2-1.14/share/doc/Macaulay2/Macaulay2Doc/html/_regular_spexpressions.html .
+The purpose of this function is to search the documentation for entries that match a "regular expression".  Read about regular expressions at https://faculty.math.illinois.edu/Macaulay2/doc/Macaulay2-1.14/share/doc/Macaulay2/Macaulay2Doc/html/_regular_spexpressions.html .  Read about `about` at file:///Applications/Macaulay2-1.14/share/doc/Macaulay2/Macaulay2Doc/html/_about.html .
 ```
 
 i69 : viewHelp about
