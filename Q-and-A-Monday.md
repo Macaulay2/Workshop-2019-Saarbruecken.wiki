@@ -758,7 +758,7 @@ Notice that the keys in the tally displayed above appear in string-sorting order
 
 Q5.  Please describe `describe`.
 
-The idea of `describe` is twofold: to bypass the printing just of the symbol name to which the object has been assigned; and to show more information to the user in mathematician-readable form.  (The function `peek` shows everything inside an object, and is of interest mainly to programmers.)  Read about `describe` at file:///Applications/Macaulay2-1.14/share/doc/Macaulay2/Macaulay2Doc/html/_describe.html .
+The idea of `describe` is twofold: to bypass the printing just of the symbol name to which the object has been assigned; and to show more information to the user in mathematician-readable form.  (The function `peek` shows everything inside an object, and is of interest mainly to programmers.)  Read about `describe` at https://faculty.math.illinois.edu/Macaulay2/doc/Macaulay2-1.14/share/doc/Macaulay2/Macaulay2Doc/html/_describe.html .
 
 ```
 i64 : viewHelp describe 
