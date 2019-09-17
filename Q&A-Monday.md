@@ -189,4 +189,7 @@ Occasionally, some messages refer to files in `/Users/dan`. Is this intended? Fo
     i1 : code assert
     stdio:1:1:(3): error: couldn't find file /Users/dan/src/M2/M2.git/M2/Macaulay2/d/startup.m2.in
 
+ANSWER: No, it was not intended.  Perhaps it can be fixed, so during the session, I showed how to
+create an "issue" on github.  Here it is: https://github.com/Macaulay2/M2/issues/1005
+
 ***
