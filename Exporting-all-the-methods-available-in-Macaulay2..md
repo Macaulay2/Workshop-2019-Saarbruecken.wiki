@@ -1,0 +1,1 @@
+How one can export all the methods available in Macaulay2 in order to provide a list for auto-completion or auto-suggestion?  
