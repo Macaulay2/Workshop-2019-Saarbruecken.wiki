@@ -10,7 +10,7 @@ Are these functions implemented correctly for D-modules by any chance? (Andras)
 
 ***
 
-How can one programmatically obtain the string `ZZ-module, submodule of ZZ^2` that is printed after the following? (Markus)
+How can one programmatically obtain the string `ZZ-module, submodule of ZZ^2` that appears here? (Markus)
 
 ```
 i1 : kernel matrix {{1,2},{3,6}}
