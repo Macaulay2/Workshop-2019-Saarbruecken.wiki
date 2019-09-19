@@ -46,3 +46,7 @@ o2 : List
 ```
 
 Is there a better way to do this in one line? (Mike Ruddy)
+
+***
+
+How to define a breakpoint for debugging? If I use `error "debug"`, then I cannot step past the error. (Marc)
